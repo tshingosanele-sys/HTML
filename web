@@ -1,0 +1,917 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ProFlow Plumbing Services</title>
+
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+    <header>
+
+        <center>
+
+            <h1>PROFLOW PLUMBING SERVICES</h1>
+
+            <p><strong>Professional Plumbing You Can Trust</strong></p>
+
+            <nav>
+
+                <a href="#home">Home</a> |
+
+                <a href="#about">About Us</a> |
+
+                <a href="#services">Services</a> |
+
+                <a href="#gallery">Gallery</a> |
+
+                <a href="#team">Our Team</a> |
+
+                <a href="#reviews">Testimonials</a> |
+
+                <a href="#booking">Book a Service</a> |
+
+                <a href="#faq">FAQ</a> |
+
+                <a href="#contact">Contact</a>
+
+            </nav>
+
+            <hr>
+
+        </center>
+
+    </header>
+
+    <!-- HOME -->
+
+    <main>
+
+        <section id="home">
+
+            <center>
+
+                <h2>Welcome to ProFlow Plumbing Services</h2>
+
+                <img src="plumber.jpg"
+
+                     alt="Professional plumber repairing plumbing pipes"
+
+                     width="700">
+
+                <p>
+
+                    Reliable, professional plumbing services for homes and businesses.
+
+                </p>
+
+                <p>
+
+                    <strong>Need an emergency plumber?</strong>
+
+                </p>
+
+                <p>
+
+                    <a href="tel:+27000000000">
+
+                        <button>CALL OUR EMERGENCY PLUMBER</button>
+
+                    </a>
+
+                </p>
+
+            </center>
+
+            <hr>
+
+        </section>
+
+        <!-- ABOUT US -->
+
+        <section id="about">
+
+            <h2>About ProFlow Plumbing</h2>
+
+            <p>
+
+                ProFlow Plumbing Services is an established local plumbing company
+
+                operating for 12 years. We specialise in residential and commercial
+
+                plumbing solutions.
+
+            </p>
+
+            <p>
+
+                The company was founded in 2014 by certified plumber
+
+                <strong>James Anderson</strong>. ProFlow Plumbing has grown to
+
+                employ 8 technicians serving the greater metropolitan area.
+
+            </p>
+
+            <h3>Our Mission</h3>
+
+            <p>
+
+                To provide reliable and professional plumbing services with
+
+                exceptional customer care.
+
+            </p>
+
+            <h3>Our Vision</h3>
+
+            <p>
+
+                To become the most trusted plumbing contractor in the region.
+
+            </p>
+
+            <h3>Why Choose Us?</h3>
+
+            <ul>
+
+                <li>12 years of plumbing experience</li>
+
+                <li>Certified professional plumbers</li>
+
+                <li>Residential and commercial services</li>
+
+                <li>Reliable customer service</li>
+
+                <li>Emergency plumbing services</li>
+
+                <li>Professional workmanship</li>
+
+            </ul>
+
+            <hr>
+
+        </section>
+
+        <!-- SERVICES -->
+
+        <section id="services">
+
+            <h2>Our Plumbing Services</h2>
+
+            <p>
+
+                We provide a wide range of professional plumbing services.
+
+            </p>
+
+            <table border="1" cellpadding="10">
+
+                <tr>
+
+                    <th>Service</th>
+
+                    <th>Description</th>
+
+                </tr>
+
+                <tr>
+
+                    <td><strong>Pipe Repairs</strong></td>
+
+                    <td>
+
+                        Repair and replacement of damaged or leaking pipes.
+
+                    </td>
+
+                </tr>
+
+                <tr>
+
+                    <td><strong>Leak Detection</strong></td>
+
+                    <td>
+
+                        Professional identification and repair of water leaks.
+
+                    </td>
+
+                </tr>
+
+                <tr>
+
+                    <td><strong>Blocked Drains</strong></td>
+
+                    <td>
+
+                        Clearing blocked sinks, drains and drainage systems.
+
+                    </td>
+
+                </tr>
+
+                <tr>
+
+                    <td><strong>Bathroom Plumbing</strong></td>
+
+                    <td>
+
+                        Installation and repair of bathroom plumbing systems.
+
+                    </td>
+
+                </tr>
+
+                <tr>
+
+                    <td><strong>Water Heaters</strong></td>
+
+                    <td>
+
+                        Installation, maintenance and repair of water heaters.
+
+                    </td>
+
+                </tr>
+
+                <tr>
+
+                    <td><strong>Commercial Plumbing</strong></td>
+
+                    <td>
+
+                        Plumbing solutions for offices, shops and other businesses.
+
+                    </td>
+
+                </tr>
+
+                <tr>
+
+                    <td><strong>Emergency Plumbing</strong></td>
+
+                    <td>
+
+                        Fast assistance for urgent plumbing problems.
+
+                    </td>
+
+                </tr>
+
+            </table>
+
+            <hr>
+
+        </section>
+
+        <!-- GALLERY -->
+
+        <section id="gallery">
+
+            <h2>Our Plumbing Work</h2>
+
+            <p>
+
+                Take a look at examples of our professional plumbing work.
+
+            </p>
+
+            <img src="plumber.jpg"
+
+                 alt="Plumber working on water pipes"
+
+                 width="500">
+
+            <br><br>
+
+            <!-- Add more pictures to your project folder -->
+
+            <img src="plumbing2.jpg"
+
+                 alt="Professional plumbing installation"
+
+                 width="500">
+
+            <br><br>
+
+            <img src="plumbing3.jpg"
+
+                 alt="Plumbing pipes and equipment"
+
+                 width="500">
+
+            <p>
+
+                <em>
+
+                    Before and after photographs of plumbing projects can be
+
+                    displayed in this section.
+
+                </em>
+
+            </p>
+
+            <hr>
+
+        </section>
+
+        <!-- TEAM -->
+
+        <section id="team">
+
+            <h2>Meet Our Team</h2>
+
+            <article>
+
+                <h3>James Anderson</h3>
+
+                <p>
+
+                    <strong>Founder & Certified Plumber</strong>
+
+                </p>
+
+                <p>
+
+                    James founded ProFlow Plumbing Services in 2014 and has
+
+                    extensive experience in residential and commercial plumbing.
+
+                </p>
+
+            </article>
+
+            <article>
+
+                <h3>Our Plumbing Technicians</h3>
+
+                <p>
+
+                    Our team consists of 8 professional technicians committed
+
+                    to providing reliable plumbing solutions.
+
+                </p>
+
+            </article>
+
+            <hr>
+
+        </section>
+
+        <!-- TESTIMONIALS -->
+
+        <section id="reviews">
+
+            <h2>Customer Testimonials</h2>
+
+            <article>
+
+                <h3>★★★★★</h3>
+
+                <p>
+
+                    "ProFlow Plumbing responded quickly to our emergency
+
+                    plumbing problem. The service was professional and reliable."
+
+                </p>
+
+                <p><strong>— Happy Homeowner</strong></p>
+
+            </article>
+
+            <article>
+
+                <h3>★★★★★</h3>
+
+                <p>
+
+                    "The plumber arrived on time and completed the work
+
+                    professionally. I would definitely recommend ProFlow."
+
+                </p>
+
+                <p><strong>— Local Property Manager</strong></p>
+
+            </article>
+
+            <article>
+
+                <h3>★★★★★</h3>
+
+                <p>
+
+                    "Excellent customer service and quality workmanship."
+
+                </p>
+
+                <p><strong>— Business Owner</strong></p>
+
+            </article>
+
+            <hr>
+
+        </section>
+
+        <!-- PRICING -->
+
+        <section id="pricing">
+
+            <h2>Service Pricing</h2>
+
+            <p>
+
+                Contact us for an accurate quotation based on your plumbing
+
+                requirements.
+
+            </p>
+
+            <table border="1" cellpadding="10">
+
+                <tr>
+
+                    <th>Service</th>
+
+                    <th>Starting Price</th>
+
+                </tr>
+
+                <tr>
+
+                    <td>Plumbing Inspection</td>
+
+                    <td>Contact Us</td>
+
+                </tr>
+
+                <tr>
+
+                    <td>Leak Repair</td>
+
+                    <td>Contact Us</td>
+
+                </tr>
+
+                <tr>
+
+                    <td>Blocked Drain</td>
+
+                    <td>Contact Us</td>
+
+                </tr>
+
+                <tr>
+
+                    <td>Pipe Repair</td>
+
+                    <td>Contact Us</td>
+
+                </tr>
+
+                <tr>
+
+                    <td>Emergency Plumbing</td>
+
+                    <td>Contact Us</td>
+
+                </tr>
+
+            </table>
+
+            <hr>
+
+        </section>
+
+        <!-- BOOKING -->
+
+        <section id="booking">
+
+            <h2>Book a Plumbing Service</h2>
+
+            <p>
+
+                Complete the form below to request a plumbing appointment.
+
+            </p>
+
+            <form action="#" method="post">
+
+                <fieldset>
+
+                    <legend>Customer Information</legend>
+
+                    <label for="fullname">Full Name:</label>
+
+                    <br>
+
+                    <input type="text"
+
+                           id="fullname"
+
+                           name="fullname"
+
+                           required>
+
+                    <br><br>
+
+                    <label for="email">Email Address:</label>
+
+                    <br>
+
+                    <input type="email"
+
+                           id="email"
+
+                           name="email"
+
+                           required>
+
+                    <br><br>
+
+                    <label for="phone">Phone Number:</label>
+
+                    <br>
+
+                    <input type="tel"
+
+                           id="phone"
+
+                           name="phone"
+
+                           required>
+
+                    <br><br>
+
+                    <label for="service">Select Service:</label>
+
+                    <br>
+
+                    <select id="service" name="service">
+
+                        <option value="pipe-repair">
+
+                            Pipe Repair
+
+                        </option>
+
+                        <option value="leak">
+
+                            Leak Detection
+
+                        </option>
+
+                        <option value="blocked-drain">
+
+                            Blocked Drain
+
+                        </option>
+
+                        <option value="bathroom">
+
+                            Bathroom Plumbing
+
+                        </option>
+
+                        <option value="water-heater">
+
+                            Water Heater
+
+                        </option>
+
+                        <option value="commercial">
+
+                            Commercial Plumbing
+
+                        </option>
+
+                        <option value="emergency">
+
+                            Emergency Plumbing
+
+                        </option>
+
+                    </select>
+
+                    <br><br>
+
+                    <label for="date">Preferred Date:</label>
+
+                    <br>
+
+                    <input type="date"
+
+                           id="date"
+
+                           name="date">
+
+                    <br><br>
+
+                    <label for="time">Preferred Time:</label>
+
+                    <br>
+
+                    <input type="time"
+
+                           id="time"
+
+                           name="time">
+
+                    <br><br>
+
+                    <label for="address">Service Address:</label>
+
+                    <br>
+
+                    <textarea id="address"
+
+                              name="address"
+
+                              rows="4"
+
+                              cols="40"></textarea>
+
+                    <br><br>
+
+                    <label for="message">Describe Your Plumbing Problem:</label>
+
+                    <br>
+
+                    <textarea id="message"
+
+                              name="message"
+
+                              rows="6"
+
+                              cols="50"></textarea>
+
+                    <br><br>
+
+                    <input type="submit"
+
+                           value="Request Appointment">
+
+                    <input type="reset"
+
+                           value="Clear Form">
+
+                </fieldset>
+
+            </form>
+
+            <hr>
+
+        </section>
+
+        <!-- FAQ -->
+
+        <section id="faq">
+
+            <h2>Frequently Asked Questions</h2>
+
+            <details>
+
+                <summary>
+
+                    Do you provide emergency plumbing services?
+
+                </summary>
+
+                <p>
+
+                    Yes. ProFlow Plumbing provides emergency plumbing
+
+                    assistance for urgent plumbing problems.
+
+                </p>
+
+            </details>
+
+            <br>
+
+            <details>
+
+                <summary>
+
+                    Do you work with commercial businesses?
+
+                </summary>
+
+                <p>
+
+                    Yes. We provide both residential and commercial
+
+                    plumbing solutions.
+
+                </p>
+
+            </details>
+
+            <br>
+
+            <details>
+
+                <summary>
+
+                    How can I book a plumbing service?
+
+                </summary>
+
+                <p>
+
+                    You can complete our online booking form or contact
+
+                    ProFlow Plumbing directly.
+
+                </p>
+
+            </details>
+
+            <br>
+
+            <details>
+
+                <summary>
+
+                    Do you repair leaking pipes?
+
+                </summary>
+
+                <p>
+
+                    Yes. Our technicians can inspect, repair and replace
+
+                    damaged or leaking pipes.
+
+                </p>
+
+            </details>
+
+            <hr>
+
+        </section>
+
+        <!-- BLOG -->
+
+        <section id="blog">
+
+            <h2>Plumbing Tips</h2>
+
+            <article>
+
+                <h3>How to Prevent Blocked Drains</h3>
+
+                <p>
+
+                    Avoid putting grease, large food particles and other
+
+                    unsuitable materials down your drains.
+
+                </p>
+
+            </article>
+
+            <article>
+
+                <h3>How to Detect a Water Leak</h3>
+
+                <p>
+
+                    Check for unusual water usage, damp areas and dripping
+
+                    taps. Contact a professional plumber if you suspect
+
+                    a serious leak.
+
+                </p>
+
+            </article>
+
+            <article>
+
+                <h3>When Should You Call a Plumber?</h3>
+
+                <p>
+
+                    Contact a professional when you experience serious
+
+                    leaks, blocked drains, pipe damage or other plumbing
+
+                    emergencies.
+
+                </p>
+
+            </article>
+
+            <hr>
+
+        </section>
+
+        <!-- CONTACT -->
+
+        <section id="contact">
+
+            <h2>Contact ProFlow Plumbing</h2>
+
+            <address>
+
+                <p>
+
+                    <strong>ProFlow Plumbing Services</strong>
+
+                </p>
+
+                <p>
+
+                    Phone:
+
+                    <a href="tel:+27000000000">
+
+                        +27 00 000 0000
+
+                    </a>
+
+                </p>
+
+                <p>
+
+                    Email:
+
+                    <a href="mailto:info@proflowplumbing.com">
+
+                        info@proflowplumbing.com
+
+                    </a>
+
+                </p>
+
+                <p>
+
+                    Service Area: Greater Metropolitan Area
+
+                </p>
+
+            </address>
+
+            <h3>Find Us</h3>
+
+            <p>
+
+                Our website can include an integrated Google Maps location
+
+                showing the areas served by ProFlow Plumbing.
+
+            </p>
+
+            <hr>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <center>
+
+            <h3>ProFlow Plumbing Services</h3>
+
+            <p>
+
+                Reliable Plumbing. Professional Service. Trusted Results.
+
+            </p>
+
+            <p>
+
+                &copy; 2026 ProFlow Plumbing Services. All Rights Reserved.
+
+            </p>
+
+            <p>
+
+                <a href="#home">Back to Top</a>
+
+            </p>
+
+        </center>
+
+    </footer>
+
+</body>
+
+</html>
